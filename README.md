@@ -356,6 +356,7 @@ What we would use this month, updated 2026-09-03. Full version with links: [king
 - **[Motion](https://usemotion.com)** — AI calendar and task planning. Best for busy professionals and small teams. [[details](https://kinged.lol/t/usemotion.com)]
 - **[Notion](https://notion.so)** — All in one workspace for docs and projects. Best for individuals and teams organizing work. [[details](https://kinged.lol/t/notion.so)]
 - **[Reclaim.ai](https://reclaim.ai)** — AI calendar for scheduling and time blocking. Best for busy professionals and teams. [[details](https://kinged.lol/t/reclaim.ai)]
+- **[ReMynd](https://remyndai.com)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - **[Tinyformat](https://tinyformat.com)** — lightweight admin panel builder. Best for indie internal tooling. [[details](https://kinged.lol/t/tinyformat.com)]
 - **[Whimsical](https://whimsical.com)** — Visual workspace for flowcharts and docs. Best for product teams and planners. [[details](https://kinged.lol/t/whimsical.com)]
 
